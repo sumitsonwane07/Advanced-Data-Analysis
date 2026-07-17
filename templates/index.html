@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Data Analysis</title>
+
+    <style>
+
+        body{
+            font-family:Arial;
+            background:#f4f4f4;
+            text-align:center;
+        }
+
+        h1{
+            color:darkblue;
+        }
+
+        img{
+            width:700px;
+            margin:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>Advanced Data Analysis using Titanic Dataset</h1>
+
+<h2>Survival Count</h2>
+<img src="{{ url_for('static', filename='survival_count.png') }}">
+
+<h2>Gender Distribution</h2>
+<img src="{{ url_for('static', filename='gender.png') }}">
+
+<h2>Age Distribution</h2>
+<img src="{{ url_for('static', filename='age.png') }}">
+
+<h2>Correlation Heatmap</h2>
+<img src="{{ url_for('static', filename='heatmap.png') }}">
+
+</body>
+</html>
